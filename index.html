@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gradient Border</title>
+  <style>
+    body { background: #f1f2f6; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .box { width: 200px; height: 200px; background: white; padding: 20px; position: relative; }
+    .box::before { content:''; position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; background: linear-gradient(45deg,#ff9ff3,#f368e0,#6c5ce7); z-index: -1; border-radius: 16px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h3>Gradient Border</h3>
+  </div>
+</body>
+</html>
